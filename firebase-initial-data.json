@@ -1,0 +1,15 @@
+{
+  "_comment": "Paste this into Firebase Realtime Database → Import JSON to initialize shop nodes",
+  "shops": {
+    "canteen": {
+      "currentToken": 0,
+      "nextToken": 1,
+      "isOpen": true
+    },
+    "printshop": {
+      "currentToken": 0,
+      "nextToken": 1,
+      "isOpen": true
+    }
+  }
+}

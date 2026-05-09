@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "835211085213",
+    "project_id": "queue-dad48",
+    "storage_bucket": "queue-dad48.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:835211085213:android:a069eea2cc2824f0649b74",
+        "android_client_info": {
+          "package_name": "com.canteenqplus"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCrLP7dRgCjdGEw5FUFNIcm6d33CsHYZJg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

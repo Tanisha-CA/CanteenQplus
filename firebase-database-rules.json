@@ -1,0 +1,28 @@
+{
+  "rules": {
+    "shops": {
+      ".read": "auth != null",
+      "$shopId": {
+        ".write": "auth != null"
+      }
+    },
+    "users": {
+      "$uid": {
+        ".read": "auth != null && auth.uid == $uid",
+        ".write": "auth != null && auth.uid == $uid"
+      }
+    },
+    "activeTokens": {
+      ".read": "auth != null",
+      "$shopId": {
+        "$uid": {
+          ".write": "auth != null"
+        }
+      }
+    },
+    "fcmMappings": {
+      ".read": "auth != null",
+      ".write": "auth != null"
+    }
+  }
+}

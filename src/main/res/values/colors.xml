@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Warm Palette -->
+    <color name="orange_primary">#E07B39</color>
+    <color name="orange_dark">#C0632A</color>
+    <color name="orange_light">#F5A96A</color>
+    <color name="orange_container">#FFE4CC</color>
+    <color name="beige">#F5ECD7</color>
+    <color name="cream">#FFF8EE</color>
+    <color name="light_brown">#A0714F</color>
+    <color name="dark_brown">#5C3D2E</color>
+
+    <!-- Semantic -->
+    <color name="success_green">#4CAF50</color>
+    <color name="error_red">#E53935</color>
+    <color name="info_blue">#1565C0</color>
+
+    <!-- Base -->
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+</resources>

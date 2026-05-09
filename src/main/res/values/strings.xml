@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">CanteenQ+</string>
+    <string name="app_description">Smart Queue Management System</string>
+
+    <!-- Auth -->
+    <string name="login_title">Welcome Back</string>
+    <string name="signup_title">Create Account</string>
+    <string name="email_hint">Email address</string>
+    <string name="password_hint">Password</string>
+    <string name="login_btn">Login</string>
+    <string name="signup_btn">Sign Up</string>
+    <string name="logout">Logout</string>
+
+    <!-- Home -->
+    <string name="select_service">Select a Service</string>
+    <string name="canteen">Canteen</string>
+    <string name="printshop">Print Shop</string>
+
+    <!-- Queue -->
+    <string name="get_token">Get My Token</string>
+    <string name="your_token">Your Token</string>
+    <string name="now_serving">Now Serving</string>
+    <string name="tokens_ahead">Tokens Ahead</string>
+    <string name="estimated_wait">Est. Wait</string>
+
+    <!-- Notifications -->
+    <string name="notif_near_title">Almost your turn! 🔔</string>
+    <string name="notif_now_title">Your turn NOW! 🍔</string>
+
+    <!-- Admin -->
+    <string name="admin_panel">Admin Panel</string>
+    <string name="next_token">Next Token</string>
+    <string name="reset_queue">Reset Queue</string>
+    <string name="live_queue">Live Queue</string>
+</resources>
